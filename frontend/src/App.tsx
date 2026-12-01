@@ -6,7 +6,7 @@ import { useAppStore } from './hooks/useAppStore';
 import { authApi } from './api/client';
 
 function AppRoutes() {
-  const { user, setUser, isAuthenticated } = useAppStore();
+  const { setUser, isAuthenticated } = useAppStore();
 
   // Check auth on mount
   React.useEffect(() => {

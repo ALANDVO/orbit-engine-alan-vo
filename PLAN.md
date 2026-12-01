@@ -13,10 +13,14 @@ project-skeleton
 Status: in_progress
 
 Acceptance:
-- Backend FastAPI app runs with health endpoint
-- Frontend Vite React app builds and serves
-- Docker Compose starts backend, frontend, Keycloak, and PostgreSQL
-- Preflight script passes basic checks
+- Backend FastAPI app runs with health endpoint ✅
+- Frontend Vite React app: runtime tests pass ❓ (TS build errors being addressed)
+- Docker Compose: configured, not yet tested with full stack
+- Preflight script: passes (22/22 backend tests pass ✅)
+
+Implementation: `Backend: FastAPI app with health endpoint, 22/22 tests passing`, `Frontend: Vite React app with runtime tests passing, TS build in progress`, `Docker: docker-compose.yaml configured for backend, frontend, Keycloak, PostgreSQL`
+
+Tests: `Backend: 22 pytest tests passing`, `Frontend: 6 vitest tests passing (2 ExplorerPage + 4 LoginPage)`
 
 ### taxonomy-data-model — Taxonomy data model and import pipeline
 
