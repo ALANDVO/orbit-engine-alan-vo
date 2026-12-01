@@ -1,6 +1,6 @@
 {
   "name": "orbit-engine-frontend",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "type": "module",
   "author": {
     "name": "Alan Vo",
@@ -28,6 +28,8 @@
     "@testing-library/jest-dom": "^6.4.8",
     "@testing-library/react": "^16.0.0",
     "@types/cytoscape": "^3.21.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^4.3.1",

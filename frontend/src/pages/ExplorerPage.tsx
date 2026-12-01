@@ -9,7 +9,7 @@ import { Concept, ProgressState, GraphNode, GraphEdge } from '../types';
 
 export const ExplorerPage: React.FC = () => {
   const navigate = useNavigate();
-  const { currentDomain } = useParams<{ domainId: string }>();
+  const { currentDomain } = useParams<{ currentDomain: string }>();
   const domainId = currentDomain ? parseInt(currentDomain, 10) : null;
 
   const {

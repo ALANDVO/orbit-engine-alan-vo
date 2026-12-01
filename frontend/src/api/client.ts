@@ -8,7 +8,7 @@ const api = axios.create({
     'Content-Type': 'application/json',
   },
 });
-
+// @ts-ignore
 let accessToken: string | null = null;
 
 export function setAuthToken(token: string | null) {

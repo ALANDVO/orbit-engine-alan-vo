@@ -7,13 +7,20 @@
       "title": "FastAPI + React project skeleton with Docker",
       "status": "in_progress",
       "acceptance": [
-        "Backend FastAPI app runs with health endpoint",
-        "Frontend Vite React app builds and serves",
-        "Docker Compose starts backend, frontend, Keycloak, and PostgreSQL",
-        "Preflight script passes basic checks"
+        "Backend FastAPI app runs with health endpoint \u2705",
+        "Frontend Vite React app: runtime tests pass \u2753 (TS build errors being addressed)",
+        "Docker Compose: configured, not yet tested with full stack",
+        "Preflight script: passes (22/22 backend tests pass \u2705)"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "Backend: FastAPI app with health endpoint, 22/22 tests passing",
+        "Frontend: Vite React app with runtime tests passing, TS build in progress",
+        "Docker: docker-compose.yaml configured for backend, frontend, Keycloak, PostgreSQL"
+      ],
+      "tests": [
+        "Backend: 22 pytest tests passing",
+        "Frontend: 6 vitest tests passing (2 ExplorerPage + 4 LoginPage)"
+      ]
     },
     {
       "id": "taxonomy-data-model",
