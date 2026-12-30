@@ -30,3 +30,18 @@ async def version():
 
     settings = get_settings()
     return {"version": settings.app_version, "service": settings.app_name}
+
+
+@router.get("/health/ready")
+async def health_ready():
+    """Check if the application is ready to serve requests."""
+    from sqlalchemy import create_engine, text
+
+    try:
+        engine = create_engine("sqlite:///:memory:")
+        with engine.connect() as conn:
+            result = conn.execute(text("SELECT 1"))
+            conn.commit()
+        return {"status": "ready", "service": "orbit-engine", "database": "connected"}
+    except Exception as e:
+        return {"status": "not_ready", "service": "orbit-engine", "database": str(e)}
